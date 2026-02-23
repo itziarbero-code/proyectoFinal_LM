@@ -1,0 +1,137 @@
+* {
+  box-sizing: border-box;
+}
+body{
+    background-color: beige;
+}
+.contenedor{
+    display: flex;
+}
+
+h1{
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-style: italic;
+}
+
+header{
+    text-align: center;
+    z-index: 1000000;
+    position: sticky;
+    top: 0%;
+    width: 100%;
+    border-top-left-radius: 8%;
+    border-top-right-radius: 8%;
+    height: 70px;
+    background-color: rgb(194, 228, 211);
+}
+
+nav{
+    background-color: rgb(194, 228, 211);
+    display: flex;
+    width: 24%;
+    height: 500px;
+    flex-wrap: wrap;
+    z-index: 1000;
+    position: fixed;
+    left: 0%;
+    top: 12%;
+}
+
+nav>div{
+    margin-left: 25%;
+}
+div>div:hover{
+    transition: 0.5s ease-in;
+    transform: scale(1.1);
+}
+
+div{
+    margin: 20px;
+}
+
+main>.anuncios{
+    margin-left: 35%;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+section>.anuncios{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.cuadrado-rosa{
+    display: flex;
+    margin-top: 10%;
+    background-color: rgb(162, 202, 182);
+    width: 80%;
+    height: 300px;
+    border-radius: 15%;
+    flex-wrap: wrap;
+    z-index: 100;
+}
+
+main p{
+    margin: 4%;
+    text-align: center;
+    font-style: italic;
+}
+
+.cuadrado-rosa:hover{
+    transition: 0.5s ease-in;
+    transform: scale(1.2);
+    text-shadow: 5px 5px 10px black;
+}
+.cuadrado-rosa{
+    transition: 0.5s ease-out;
+}
+
+.cuadrado-rosa img{
+    width: 40%;
+    align-items: center;
+    margin-left: 25%;
+    margin-top: 20px;
+    padding: 1%;
+}
+.anuncios button{
+    width: 50%;
+    height: 50px;
+    margin-left: 25%;
+    margin-top: 20px;
+    background-color: rgb(122, 174, 148);
+    border-color: rgb(162, 202, 182);
+    font-size: 20px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+}
+
+nav img{
+    width: 40%;
+    border-radius: 50%;
+}
+
+.cuadrado-rosa:first-of-type{
+    height: 334px;
+}
+.cuadrado-rosa:nth-of-type(2){
+    height: 384px;
+}
+.cuadrado-rosa:nth-of-type(3), .cuadrado-rosa:nth-of-type(4){
+    height: 385px;
+}
+
+h2{
+    text-decoration: underline;
+}
+
+.Brochas>img{
+    width: 30%;
+}
+
+
+footer{
+    position: sticky;
+    background-color: rgb(141, 204, 173);
+    text-align: center;
+    height: 30px;
+}
